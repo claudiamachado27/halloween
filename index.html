@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt" data-bs-theme="dark">
+<head>
+    <!-- Definições de metadados e configurações da página -->
+    <meta charset="UTF-8"><!-- Define o conjunto de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Responsividade em dispositivos móveis -->
+    <meta name="description" content="O destino Nº1 para o Halloween! Disfarces, acessórios, decoração e maquiagem. A sua festa de terror começa agora!"><!-- Descrição da página (importante para SEO e resultados de busca) -->
+    <title>Halloween</title><!-- Título que aparece na aba do navegador -->
+    <link rel="stylesheet" type="text/css" href="css/style.css"><!-- Arquivo de estilos CSS externo -->
+    <link rel="icon" type="image/x-icon" href="imagens/favicon.png"><!-- Ícone que aparece na aba do navegador (favicon) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"><!-- Bootstrap CSS -->
+
+</head>
+  
+<body>
+    <!-- Header -->
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid"> 
+            
+            <a class="navbar-brand" href="index.html">
+                <img src="imagens/logo-white.svg" width="220" alt="Logo">
+            </a>
+
+            <div class="d-flex order-lg-3">   
+                <div class="nav-icons-mobile d-flex align-items-center">
+                    <a href="#" class="text-white me-3 d-lg-none" title="Conta"><i class="bi bi-person"></i></a>
+                    <a href="#" class="text-white me-3 d-lg-none" title="Pesquisar"><i class="bi bi-search"></i></a>
+                    <a href="carrinho.html" title="Carrinho" class="text-white me-3 d-lg-none" style="position:relative;">
+                        <i class="bi bi-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </a>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="disfarces.html">Disfarces</a>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link" style="cursor: default;">Acessórios</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link" style="cursor: default;">Decorações</span>
+                    </li>
+                    <li class="nav-item">
+                        <span class="nav-link" style="cursor: default;">Make Up</span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+              
+            <div class="nav-icons d-none d-lg-block order-lg-3">
+                <a href="#" title="Conta" class="text-white me-3"><i class="bi bi-person"></i></a>
+                <a href="#" title="Pesquisar" class="text-white me-3"><i class="bi bi-search"></i></a>
+                <a href="#" title="Favoritos" class="text-white me-3"><i class="bi bi-heart"></i></a>
+                <a href="carrinho.html" title="Carrinho" class="text-white" style="position:relative;">
+                    <i class="bi bi-cart"></i>
+                    <span class="cart-badge">2</span>
+                </a>
+            </div>
+
+        </div>
+    </nav>
+    </header>
+    
+    <main>
+        <!-- Sessão Hero com modal -->  
+        <section class="hero pt-5 mx-auto">
+            <div class="hero-content text-dark text-center text-lg-start ">
+                <p class="small text-uppercase mb-2">As Bruxas estão à solta</p>
+                <h1 class="fw-bold mb-2">Temos um caldeirão de ofertas para si.</h1>
+                <p class="mb-3"> <br>Não deixe passar essa oportunidade!</p>
+                <a href="#" class="btn btn-laranja btn-sm" data-bs-toggle="modal" data-bs-target="#form-modal">Saiba mais</a>
+            </div>
+        </section>
+        <section class="modal fade" tabindex="-1" id="form-modal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Subscreva a Nossa Newsletter! ✉️</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+            
+                    <div class="modal-body">
+                        <form action="aqui-seria-o-script-de-processamento.php" method="POST"><!-- não irá funcionar, pois não tem ligação a BD -->
+                            <div class="mb-3">
+                                <h5 class="modal-title">Desbloqueie seu Presente! 🎁</h5>
+                                <p>Seja o primeiro a saber das nossas novidades, tendências e ofertas secretas. Subscreva agora e receba um cupom de <strong>15% de desconto </strong> para usar na sua primeira compra!</p>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" id="emailInput" name="email" placeholder="nome@exemplo.com" required>
+                                <div class="form-text">Nunca partilharemos o seu email com ninguém.</div>
+                            </div>
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="consentCheck" required>
+                                <label class="form-check-label" for="consentCheck">Concordo em receber emails promocionais.</label>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-laranja"  data-bs-dismiss="modal">Quero Meu Desconto!</button>
+                            </div> 
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sessão Produtos em Destaque  --> 
+        <section id="productos" class="pt-5 pb-0 justify-content-center mb-2">
+            <h2 class="text-center my-5">Produtos em Destaque</h2>
+
+            <div class="container text-center ">
+                <div class="row ">
+                    <div class="col-lg">
+                        <div class="card mb-5">
+                            <img src="imagens/disfarces.jpg" class="card-img-top" alt="Disfarces">
+                            <div class="card-body">   
+                                <h5 class="card-title">Disfarces</h5>
+                                <p class="card-text">Prepare-se para a noite mais assustadora do ano. Dos clássicos vampiros aos mais recentes terrores de cinema.</p>
+                                <a href="disfarces.html" class="btn btn-laranja">Ver mais</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg">
+                        <div class="card mb-5">
+                            <img src="imagens/acessorios.jpg" class="card-img-top" alt="Acessórios">
+                            <div class="card-body">   
+                                <h5 class="card-title">Acessórios</h5>
+                                <p class="card-text">O toque final que transforma o bom no aterrorizante. Perucas, máscaras, sangue falso e todos os adereços essenciais.</p>
+                                <button class="btn btn-laranja">Ver mais</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg">
+                        <div class="card mb-5">
+                            <img src="imagens/decoracoes.jpg" class="card-img-top" alt="Decorações">
+                            <div class="card-body">   
+                                <h5 class="card-title">Decorações</h5>
+                                <p class="card-text">Transforme sua casa em um covil de arrepiar. De teias de aranha fantasmagóricas a abóboras macabras iluminadas.</p>
+                                <button class="btn btn-laranja">Ver mais</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg">
+                        <div class="card mb-5">
+                            <img src="imagens/make-up.jpg" class="card-img-top" alt="Make Up">
+                            <div class="card-body">   
+                                <h5 class="card-title">Make Up</h5>
+                                <p class="card-text">Crie feridas realistas, rostos de caveira ou um look zombie perfeito. Kits profissionais para maquiagem de terror.</p>
+                                <button class="btn btn-laranja">Ver mais</button>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+        </section>
+
+        <!-- Sessão carrosel logos  --> 
+        <section class="container  pt-5 pb-3">
+            <div class="row justify-content-md-center">
+                <div class="col-12 col-md-10 col-lg-8 col-xl-7 col-xxl-6">
+                    <h2 class="text-center my-0">Marcas que Trabalhamos</h2>
+                    <p class="text-secondary mb-2 mt-3 text-muted text-center">Temos mais de 7.500 exclusividades de mais de 100 filmes, programas e muito mais!</p>
+                </div>  
+            </div>
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="lc-block">
+                        <div id="carouselLogos" class="carousel slide pt-5 pb-5" data-bs-ride="carousel">
+                            <div class="carousel-inner px-5">
+                                <div class="carousel-item active">
+                                    <div class="row">
+                                        <div class="col-6 col-lg-2 align-self-center">
+                                            <img class="d-block w-60 px-3 mb-3  rounded-circle" src="imagens/disney-logo-lg.jpg" alt="Logo Disney">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-60 px-3  mb-3 rounded-circle" src="imagens/marvel-logo-lg.jpg" alt="Logo Marvel">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/harry-potter-logo-lg.jpg" alt="Logo Harry Potter">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-60 px-3  mb-3 rounded-circle" src="imagens/ghostbusters-lg.jpg" alt="Logo Ghosbusters">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/wizard-of-oz-lg.jpg" alt="Logo Mágico de Oz">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/nintendo-lg.jpg" alt="Logo Nintendo">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="row">
+                                        <div class="col-6 col-lg-2 align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/dr-seuss-logo-lg.jpg" alt="Logo Dr. Seuss">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/care-bears-logo-gray-upd-lg.jpg" alt="Logo Care Bears">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/anime-red-logo-lg.jpg" alt="Logo Anime">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/alice-in-wonderland-lg.jpg" alt="Logo Alice no País das Maravilhas">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/nintendo-lg.jpg" alt="Logo Nintendo">
+                                        </div>
+                                        <div class="col-6 col-lg-2  align-self-center">
+                                            <img class="d-block w-70 px-3  mb-3 rounded-circle" src="imagens/harry-potter-logo-lg.jpg" alt="Logo Harry Potter">
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sessão Benefícios  --> 
+        <section class="beneficios text-dark py-5 bg-light">
+            <div class="container h-100 d-flex align-items-center">
+                <div class="row w-100 text-center ">
+                    <div class="col-xl">
+                        <i class="bi bi-truck fs-1 me-2"></i>
+                        <h5 class="card-title">Envio Rápido</h5>
+                        <p class="card-text">Enviamos para todo Portugal em até 2 dias</p>
+                    </div>
+        
+                    <div class="col-xl">
+                        <i class="bi bi-cash fs-1 me-2"></i>
+                        <h5 class="card-title">Preços Incríveis</h5>
+                        <p class="card-text">Produtos com preços imbatíveis e assustadores</p>
+                    </div>
+
+                    <div class="col-xl">
+                        <i class="bi bi-shield-check fs-1 me-2"></i>
+                        <h5 class="card-title">Garantia de Satisfação</h5>
+                        <p class="card-text">14 dias para devolução sem complicação</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-dark pt-5 border-top">
+        <div class="container">
+            <div class="row">
+                <!-- Imagem e texto -->
+                <div class="col-md-4 mb-4 text-center text-md-start">
+                    <a class="navbar-brand" href="index.html">
+                <img src="imagens/logo-white.svg" width="220" ></a>
+                    <p class="text-muted">
+                        Disfarces completos, decorações macabras e make up profissional para ser a estrela da noite de Halloween.
+                    </p>
+                </div>
+
+                <div class="col-md-2 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">Links Rápidos</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-muted text-decoration-none">Início</a></li>
+                        <li><a href="disfarces.html" class="text-muted text-decoration-none">Disfarces</a></li>
+                        <li class="text-muted text-decoration-none">Acessórios</li>
+                        <li class="text-muted text-decoration-none">Decorações</li>
+                        <li class="text-muted text-decoration-none">Make Up</li>
+                    </ul>
+                </div>
+
+                <!-- Informações -->
+                <div class="col-md-3 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">+ Informações</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-muted text-decoration-none">FAQs</li>
+                        <li><a href="contactos.html" class="text-muted text-decoration-none">Contactos</a></li>
+                        <li class="text-muted text-decoration-none">Envio e Retorno</li>
+                        <li class="text-muted text-decoration-none">Política de Privacidade</li>
+                        <li class="text-muted text-decoration-none">Termos & Condições</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-md-3 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">Newsletter</h6>
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="Seu email">
+                        <button class="btn btn-laranja">Subscrever</button>
+                    </form>
+                    <div class="mt-3">
+                        <a href="#" class="text-muted me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 pt-3 pb-3 border-top">
+                <p class="mb-0 text-muted">&copy; 2025 Halloween. Todos os direitos reservados | Desenvolvido com <span style="color: #ef3f17">❤</span> por <a href="https://claudiamachado.me/" target="_blank" rel="noopener" style="color: #F06422; text-decoration: none;">Claudia Machado</a></p>
+            </div>
+        </div>
+    </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script defer src="js/script.js"></script>
+</body>
+</html>

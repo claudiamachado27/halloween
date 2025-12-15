@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="pt" data-bs-theme="dark">
+<head>
+    <!-- Definições de metadados e configurações da página -->
+    <meta charset="UTF-8"><!-- Define o conjunto de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!-- Responsividade em dispositivos móveis -->
+    <meta name="description" content="Encontre o disfarce perfeito! Dos clássicos vampiros aos mais recentes terrores de cinema. Seja a lenda da festa de Halloween."><!-- Descrição da página (importante para SEO e resultados de busca) -->
+    <title>Disfarces</title><!-- Título que aparece na aba do navegador -->
+    <link rel="stylesheet" type="text/css" href="css/style.css"><!-- Arquivo de estilos CSS externo -->
+    <link rel="icon" type="image/x-icon" href="imagens/favicon.png"><!-- Ícone que aparece na aba do navegador (favicon) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"><!-- Bootstrap CSS -->
+
+</head>
+  
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container-fluid"> 
+                
+                <a class="navbar-brand" href="index.html">
+                    <img src="imagens/logo-white.svg" width="220" alt="Logo">
+                </a>
+
+                <div class="d-flex order-lg-3">   
+                    <div class="nav-icons-mobile d-flex align-items-center">
+                        <a href="#" class="text-white me-3 d-lg-none" title="Conta"><i class="bi bi-person"></i></a>
+                        <a href="#" class="text-white me-3 d-lg-none" title="Pesquisar"><i class="bi bi-search"></i></a>
+                        <a href="carrinho.html" title="Carrinho" class="text-white me-3 d-lg-none" style="position:relative;">
+                            <i class="bi bi-cart"></i>
+                            <span class="cart-badge">2</span>
+                        </a>
+                    </div>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="disfarces.html">Disfarces</a>
+                        </li>
+                        <li class="nav-item">
+                            <span class="nav-link" style="cursor: default;">Acessórios</span>
+                        </li>
+                        <li class="nav-item">
+                            <span class="nav-link" style="cursor: default;">Decorações</span>
+                        </li>
+                        <li class="nav-item">
+                            <span class="nav-link" style="cursor: default;">Make Up</span>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactos.html">Contactos</a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="nav-icons d-none d-lg-block order-lg-3">
+                    <a href="#" title="Conta" class="text-white me-3"><i class="bi bi-person"></i></a>
+                    <a href="#" title="Pesquisar" class="text-white me-3"><i class="bi bi-search"></i></a>
+                    <a href="#" title="Favoritos" class="text-white me-3"><i class="bi bi-heart"></i></a>
+                    <a href="carrinho.html" title="Carrinho" class="text-white" style="position:relative;">
+                        <i class="bi bi-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </a>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <section class="produtos py-5">
+        <div class="container mt-5">
+            <!-- Breadcrumb -->
+            <nav class="produtos-navbar mb-4" aria-label="breadcrumb" >
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item "><a class="breadcrumb-link-color" href="index.html">Início</a></li>
+                    <li class="breadcrumb-item"><a class="breadcrumb-link-color" href="disfarces.html">Disfarces</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Fantasia Clássica de Malévola</li>
+                </ol>
+            </nav>
+
+            <!-- Produtos -->
+            <div class="row g-4">
+                <!-- Colunas de imagem -->
+                <div class="col-lg-6">
+                    <div class="row g-2 mb-3">
+                        <div class="col-3">
+                            <img src="imagens/produto-15-1.png" class="img-fluid rounded small-img mb-2" alt="Thumbnail 1">
+                            <img src="imagens/produto-15-2.png" class="img-fluid rounded small-img mb-2" alt="Thumbnail 2">
+                            <img src="imagens/produto-15-3.png" class="img-fluid rounded small-img" alt="Thumbnail 3">
+                        </div>
+                        <div class="col-9">
+                            <div class="big-img mb-3">
+                                <img src="imagens/produto-15.png" class="img-fluid rounded" alt="Product Image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna de detalhes do produto -->
+                <div class="col-lg-6">
+                    <h1 class="mb-3 text-white">Fantasia Clássica de Malévola</h1>
+                    <h3 class="text-muted mb-3">50€</h3>
+
+                    <!-- Avaliação -->
+                    <div class="mb-3">
+                        <span class="text-warning fs-5">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                        <span class="ms-2 text-muted">(120 avaliações)</span>
+                    </div>
+
+                    <!-- Descrição -->
+                    <p class="mb-3">Arrase na sua próxima festa de Halloween, nossa Fantasia Clássica de Malévola da Disney é perfeita!
+                    </p>
+
+                    <!-- Tamanho -->
+                    <div class="mb-3">
+                        <label for="size" class="form-label fw-bold">Tamanho:</label>
+                        <select class="form-select w-25" id="size">
+                            <option selected>Pequeno</option>
+                            <option>Médio</option>
+                            <option>Grande</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de quantidade -->
+                    <div class="mb-4 d-flex align-items-center flex-wrap flex-md-nowrap">
+                        <label class="fw-bold me-3 mb-2 mb-md-0">Quantidade:</label>
+                        <div class="quantity-selector d-flex align-items-center border rounded overflow-hidden"
+                            style="max-width: 150px;">
+                            <button class="btn btn-light px-3 py-1" type="button" id="minus-btn">-</button>
+                            <input type="text" class="form-control text-center border-0" value="1" id="quantity"
+                                readonly>
+                            <button class="btn btn-light px-3 py-1" type="button" id="plus-btn">+</button>
+                        </div>
+                    </div>
+
+                    <!-- Botão de adicionar ao carrinho -->
+                    <a href="carrinho.html" class="btn btn-laranja btn-lg" role="button">Adicionar ao Carrinho</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Tabela informações de produtos  -->
+    <section class="produtos-tabs py-5">
+        <div class="container">
+            <!-- Nav -->
+            <ul class="nav nav-tabs mb-4" id="productTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active text-white" id="descricao-tab" data-bs-toggle="tab"
+                        data-bs-target="#descricao" type="button" role="tab">Descrição</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-secondary text-white" id="adicional-tab" data-bs-toggle="tab"
+                        data-bs-target="#adicional" type="button" role="tab">Informação Adicional</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-secondary text-white" id="avaliacao-tab" data-bs-toggle="tab"
+                        data-bs-target="#avaliacao" type="button" role="tab">Avaliação</button>
+                </li>
+            </ul>
+
+            <!-- Conteúdo da tabela -->
+            <div class="tab-content" id="productTabContent">
+                <!-- Descrição da tabela -->
+                <div class="tab-pane fade show active text-white" id="descricao" role="tabpanel">
+                    <p>Faça um espetáculo com este robe longo. <br>Feito de veludo rico com detalhes em tafetá rosa e roxo, o robe cria uma leve mudança de cor a cada movimento, enquanto suas bainhas em zigue-zague garantem um caimento fluido, assim como o conjunto característico de Malévola. <br>Um acessório de cabeça esculpido com dois chifres e uma faixa elástica ajustável completam o traje confortavelmente.</p>
+    
+                </div>
+
+                <!-- Informação adicional Tab -->
+                <div class="tab-pane fade" id="adicional" role="tabpanel">
+                    <ul>
+                        <li>100% poliéster</li>
+                        <li>O robe de veludo tem um zíper invisível no centro da frente</li>
+                        <li>Tafetá bicolor rosa e roxo na gola e no robe</li>
+                        <li>Material metálico laminado de dois tons no forro das mangas</li>
+                        <li>O acessório de cabeça em veludo com enchimento de fibra tem detalhes de forro em tafetá roxo</li>
+                        <li>Ajustador de tamanho de faixa elástica dentro da borda do capacete, tiras elásticas para prender sob o queixo</li>
+                    </ul>
+                </div>
+
+                <!-- Avaliação Tab -->
+                <div class="tab-pane fade" id="avaliacao" role="tabpanel">
+                    <div class="row g-3 mt-3">
+                        <!-- Review Card 1 -->
+                        <div class="col-md-6">
+                            <div class="card p-3 shadow-sm">
+                                <div class="d-flex mb-2">
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                                    <span class="ms-2 text-muted">Joana Prado</span>
+                                </div>
+                                <p>Fantasia espetacular! Qualidade e corte fiéis ao visual clássico. As asas e chifres são perfeitos. Recebi elogios a noite toda. Vale o investimento!
+                                </p>
+                            </div>
+                        </div>
+                        <!-- Review Card 2 -->
+                        <div class="col-md-6">
+                            <div class="card p-3 shadow-sm">
+                                <div class="d-flex mb-2">
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                    <span class="ms-2 text-muted">Maria Souza</span>
+                                </div>
+                                <p>Qualidade surpreendente para uma fantasia. O tecido é ótimo e o disfarce é confortável para usar. Os chifres são firmes e o conjunto durará vários anos. Recomendo!</p>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 2 -->
+                        <div class="col-md-6">
+                            <div class="card p-3 shadow-sm">
+                                <div class="d-flex mb-2">
+                                    <span class="text-warning">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                    <span class="ms-2 text-muted">Odete Rotman</span>
+                                </div>
+                                <p>Detalhes incríveis! A capa e a gola dão um ar sombrio e teatral. Os chifres têm a dimensão ideal, intimidantes e leves. Autenticidade garantida!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+
+    <footer class="bg-dark text-dark pt-5 border-top">
+        <div class="container">
+            <div class="row">
+                <!-- Imagem e texto -->
+                <div class="col-md-4 mb-4 text-center text-md-start">
+                    <a class="navbar-brand" href="index.html">
+                <img src="imagens/logo-white.svg" width="220" ></a>
+                    <p class="text-muted">
+                        Disfarces completos, decorações macabras e make up profissional para ser a estrela da noite de Halloween.
+                    </p>
+                </div>
+
+                <div class="col-md-2 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">Links Rápidos</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-muted text-decoration-none">Início</a></li>
+                        <li><a href="disfarces.html" class="text-muted text-decoration-none">Disfarces</a></li>
+                        <li class="text-muted text-decoration-none">Acessórios</li>
+                        <li class="text-muted text-decoration-none">Decorações</li>
+                        <li class="text-muted text-decoration-none">Make Up</li>
+                    </ul>
+                </div>
+
+                <!-- Informações -->
+                <div class="col-md-3 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">+ Informações</h6>
+                    <ul class="list-unstyled">
+                        <li class="text-muted text-decoration-none">FAQs</li>
+                        <li><a href="contactos.html" class="text-muted text-decoration-none">Contactos</a></li>
+                        <li class="text-muted text-decoration-none">Envio e Retorno</li>
+                        <li class="text-muted text-decoration-none">Política de Privacidade</li>
+                        <li class="text-muted text-decoration-none">Termos & Condições</li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-md-3 mb-4 text-center text-md-start">
+                    <h6 class="fw-bold mb-3 text-white">Newsletter</h6>
+                    <form class="d-flex">
+                        <input type="email" class="form-control me-2" placeholder="Seu email">
+                        <button class="btn btn-laranja">Subscrever</button>
+                    </form>
+                    <div class="mt-3">
+                        <a href="#" class="text-muted me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-muted me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-muted"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 pt-3 pb-3 border-top">
+                <p class="mb-0 text-muted">&copy; 2025 Halloween. Todos os direitos reservados | Desenvolvido com <span style="color: #ef3f17">❤</span> por <a href="https://claudiamachado.me/" target="_blank" rel="noopener" style="color: #F06422; text-decoration: none;">Claudia Machado</a></p>
+            </div>
+        </div>
+    </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script defer src="js/script.js"></script>
+</body>
+</html>

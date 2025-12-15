@@ -1,0 +1,258 @@
+
+/* Importa biblioteca de icones do Bootstrap */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+/* ----------   TODAS AS PÁGINAS ---------- */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+/* Estilos para header (menu) */
+.navbar-nav{
+     cursor: pointer;
+}
+
+.navbar-nav .nav-link:hover{
+    text-decoration: none;
+    border-bottom: 2px solid #f06422;
+}
+
+.navbar-nav .nav-link.active{
+    text-decoration: none;
+    border-bottom: 2px solid #f06422;
+}
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: .9rem;
+    padding-left: 50px;
+}
+
+.nav-icons a {
+    color: #f9f9f9;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.nav-icons a:hover{
+    color: #f06422;
+}
+
+.nav-icons .bi {
+    font-size: 18px;
+}
+
+.navbar-toggler {
+    border: none;
+    font-size: 18px;
+    color: #111;
+    padding: .25rem .5rem;
+}
+
+.nav-icons-mobile a,
+.nav-icons a {
+    font-size: 1.4rem; 
+    color: #fff; 
+    text-decoration: none;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -5px; 
+    right: -10px; 
+    padding: 3px 5px;
+    border-radius: 50%;
+    background-color: #f06422; 
+    color: white;
+    font-size: 0.65rem;
+    line-height: 1;
+    border-radius: 100%;
+    z-index: 10;
+} 
+
+@media (min-width: 992px) { /* Breakpoint 'lg' */
+.navbar .container-fluid {
+     max-width: 1320px;
+     margin-left: auto;
+     margin-right: auto;
+}
+}
+
+/* Estilos para botões */
+.btn-laranja {
+    background-color: #f06422 !important; 
+    color: white !important; 
+    border-color: #f06422; 
+}
+
+.btn-laranja:hover {
+    background-color: #E65C00 !important; 
+    border-color: #E65C00; 
+    color: white !important;
+}
+
+.btn-laranja:active,
+.btn-laranja:focus {
+    background-color: #f06422 !important;
+    border-color: #f06422 !important;
+}
+
+
+/* ---------- PÁGINA INICIAL  ---------- */
+/* Estilos para hero */
+.hero {
+    background: url('../imagens/bg-hero-inicio.webp') center/cover no-repeat ;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.928);
+    padding: 36px;
+    border-radius: 10px;
+    max-width: 520px;
+}
+
+/* ---------- PÁGINA DISFARCES  ---------- */
+/* Estilos para header */
+.small-banner h1 {
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.small-banner .breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.produtos-navbar{
+    --bs-breadcrumb-divider: '>';
+    background-color: #F9F1E7;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.produtos-navbar .breadcrumb-item + .breadcrumb-item::before {
+    color: #000000; 
+}
+/* Estilos para cards */
+.produtos-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform .25s ease, box-shadow .25s ease;
+    background: #fff;
+}
+
+.produtos-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(248, 246, 246, 0.349);
+}
+/* Estilos para paginação */
+.pagination .page-item .page-link {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    border: 1px solid #ddd;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #F06422;
+    color: #fff;
+    border-color: #F06422;
+}
+
+.pagination .page-item .page-link:hover {
+    background-color: #F06422;
+    color: #fff;
+    border-color: #F06422;
+}
+@media (max-width: 992px) { /* Breakpoint 'lg' */
+.small-banner {
+    height:  250px !important;
+    margin-top: 80px;
+}
+.hero {
+    background: url('../imagens/bg-hero-inicio.webp') center/cover no-repeat ;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 5%;
+    padding-right: 5%;
+}
+}
+
+/* ---------- PAGINA PRODUTO - Fantasia Clássica de Malévola ---------- */
+/*  Estilos para breadcrumb */
+.breadcrumb-link-color {
+    color: #191918; 
+    text-decoration: none;
+}
+    
+.breadcrumb-link-color:hover {
+    color: #f06422; 
+}
+
+.breadcrumb-item.active {
+    --bs-breadcrumb-item-active-color: #f06422; 
+}
+
+/*  Estilos para a seção de produtos */
+.small-img {
+    cursor: pointer;
+    transition: transform 0.3s, border 0.3s;
+    border: 2px solid transparent;
+}
+
+.small-img:hover {
+    transform: scale(1.05);
+    border: 2px solid #000;
+}
+
+.big-img img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.btn-outline-dark {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.btn-outline-dark:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Tab */
+.produtos-tabs .nav-link {
+    color: white !important;
+}
+
+.produtos-tabs .nav-link.active {
+    color: #F06422 !important; 
+}
+
+.produtos-tabs .nav-link:hover {
+    color: #F0F0F0 !important; 
+}
+
+/* Card avaliação */
+.card {
+    border: none;
+    border-radius: 10px;
+}
